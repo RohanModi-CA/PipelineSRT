@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "thinking_reasoning": {
+      "type": "string"
+    },
+    "final_debled_string": {
+      "type": "string"
+    }
+  },
+  "propertyOrdering": [
+    "thinking_reasoning",
+    "final_debled_string"
+  ],
+  "required": [
+    "thinking_reasoning",
+    "final_debled_string"
+  ]
+}

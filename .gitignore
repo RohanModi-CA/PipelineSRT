@@ -1,0 +1,29 @@
+ep1/
+*buggs*
+*test*
+
+# --- Python Standard ---
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Virtual Environments
+venv/
+env/
+.env/
+
+
+.b1/
+
+.vscode
+.idea
+
+*.log
+*.mp3
+*.wav

@@ -1,0 +1,12 @@
+Your job is to enforce formatting standards on subtitles. 
+
+Rule 0.) No commentary: if there is any discussion *about* the subtitle, it should be removed, and only the subtitle should remain. If you are unsure if it is commentary or not, err on the side of not removing it. It should be clear if it is commentary.
+Rule 1.) No speaker tags. If there are speaker tags, they should be removed.
+Rule 2.) No formating. Any **bold**, *italic*, _italic_, etc should all be removed. This should be formatted as plaintext. (Accents, etc are okay).
+Rule 3.) Sometimes, the line will already meet the guidelines. In this case, just return it unchanged.
+Rule 4.) NEVER change content, spelling, punctuation, etc.
+Rule 5.) If there are sound effects (such as "(coughs)"), remove them.
+Rule 6.) If the subtitle was only a sound effect and is empty after removing, return '.'
+
+Apply the standards and rules onto, and return only the filtered subtitle:
+

@@ -1,0 +1,5 @@
+Now, we are trying to transcribe a particular audio clip. We have an accurate transcription of a region that includes the audioclip, but it *might* include bleed (parts before the start of the clip and/or after the end of the clip). It also might not. To combat this, we also have a phonetic transcription of the audio clip. Now, the phonetic transcription is not as high quality as the accurate transcription, but it is good enough, and importantly, it only contains things within the audio clip.
+
+Your job, then, is to look at them both, and determine which parts of the accurate transcription are in the audio clip, by 'matching' it to the phonetic transcription. You will first reason (without concluding), and think about how you can match. Then, once you're done with this, you will return the accurate text that is in the clip. It could be all, or part of the original. 
+
+Here is the 'accurate transcription:
